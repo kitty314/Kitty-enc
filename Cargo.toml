@@ -1,12 +1,11 @@
 [package]
 name = "kitty_enc"
-version = "0.5.25-dev.1"
+version = "0.5.25-dev.2"
 edition = "2024"
 
 [dependencies]
 anyhow = "1.0.104"
 clap = { version = "4.6.7", features = ["derive"] }
-walkdir = "2.5.0"
 rand = "0.10.3" # 似乎可信任
 chrono = "0.4.45"
 zeroize = { version = "1.9.1", features = ["derive"] }
@@ -16,6 +15,8 @@ ignore = "0.4.34"
 ctrlc = "3.5.1"
 lazy_static = "1.5.0"
 libsodium-rs = { version = "0.3.0", features = ["optimized", "fetch-latest"] }
+
+# walkdir = "2.5.0" # 没有用到
 
 # argon2 = { version = "0.5.3", features = ["zeroize"] } # 依赖不可信任
 # chacha20poly1305 = "0.10.1" # 主体可信任，依赖未审察

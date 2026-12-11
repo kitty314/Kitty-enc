@@ -300,7 +300,7 @@ fn base_read_editor() -> Result<String> {
     my_println!("输入你要处理的消息，注意编码不是加密，输入内容不受保护");   
     loop{
         check_is_interrupted_to_err()?;
-        let result= dialoguer::Editor::new()
+        let result= dialoguer::Editor::default()
             .extension(".tmp")
             .require_save(true)
             .trim_newlines(true)

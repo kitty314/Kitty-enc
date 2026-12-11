@@ -218,7 +218,7 @@ fn msg_read_terminal_passwd(prompt:&str) -> Result<Zeroizing<String>> {
 /// 使用编辑器读取信息(基础函数)
 fn msg_read_editor() -> Result<Zeroizing<String>> {
     check_is_interrupted_to_err()?;
-    let result: Zeroizing<String> = Zeroizing::new(dialoguer::Editor::new()
+    let result: Zeroizing<String> = Zeroizing::new(dialoguer::Editor::default()
         .extension(".tmp")
         .require_save(true)
         .trim_newlines(true)

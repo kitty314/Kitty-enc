@@ -1,13 +1,12 @@
 [package]
 name = "libsodium-rs"
-version = "0.3.0"
+version = "0.3.1"
 edition = "2021"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "Rust bindings to libsodium for authenticated encryption, signatures, password hashing, key exchange, and streaming encryption"
 license = "MIT"
 repository = "https://github.com/jedisct1/libsodium-rs"
 documentation = "https://docs.rs/libsodium-rs"
-homepage = "https://github.com/jedisct1/libsodium-rs"
 readme = "README.md"
 keywords = ["libsodium", "sodium", "encryption", "cryptography", "bindings"]
 categories = ["cryptography", "external-ffi-bindings", "api-bindings"]
@@ -20,7 +19,7 @@ include = [
 rust-version = "1.88.0"
 
 [dependencies]
-libsodium-sys-stable = "1.24.3"
+libsodium-sys-stable = "1.24.4"
 thiserror = "2.0"
 ctor = "1.0"
 libc = "0.2"
